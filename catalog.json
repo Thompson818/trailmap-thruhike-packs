@@ -1,5 +1,15 @@
-﻿{
+{
   "schemaVersion": 1,
-  "packs": []
+  "packs": [
+    {
+      "regionID": "jmt-thru-hike",
+      "name": "John Muir Trail",
+      "revision": "jmt-thru-hike-recovery.precision1",
+      "generationDate": "2026-12-31T07:41:13Z",
+      "packKind": "thru-hike",
+      "bytes": 81647318,
+      "sha256": "f812f76dc53624206a4d259c792327ec1947150018db9cc695626a94a6d43587",
+      "downloadURL": "https://github.com/Thompson818/trailmap-thruhike-packs/releases/download/jmt-thru-hike-recovery.precision1/jmt-thru-hike-recovery.precision1.trailmappack"
+    }
+  ]
 }
-
